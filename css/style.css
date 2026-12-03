@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  outline: 2px solid grey;
 }
 body {
   color: #1c2a1e;
