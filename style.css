@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* outline: 2px solid grey; */
+}
+body {
+  color: #1c2a1e;
+  background-color: #f4f8f1;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 40px;
+  background-color: #dcebd5;
+}
+.logo-bett {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo {
+  width: 100px;
+}
+.bett {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-size: 24px;
+}
+.navbar {
+  display: flex;
+  gap: 32px;
+}
+.bouton {
+  background-color: #2f5233;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+/* accueil */
+.event {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 20px;
+  height: 120px;
+  background-color: #2f5233;
+  color: #ffffff;
+}
+.main-content {
+  display: flex;
+}
+.aside {
+  width: 200px;
+  padding: 20px 40px;
+}
+.interlien {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#accueil {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0px;
+}
+.desc-accueil {
+  width: 800px;
+}
+#accessibilite {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 0px;
+}
+.titre-index {
+  text-align: center;
+}
+/* entrain de me battre pour faire l'affichage comme je veux */
+.desc-accessibilite {
+}
