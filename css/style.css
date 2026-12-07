@@ -92,3 +92,15 @@ body {
 /* entrain de me battre pour faire l'affichage comme je veux */
 .desc-accessibilite {
 }
+
+/* ============= CONTACT=========*/
+
+.pdp {
+  width: 100px;
+  height: 100px;
+}
+/* ============= GALERIE=========*/
+.photo-galerie {
+  width: 300px;
+  height: 200px;
+}
