@@ -1,13 +1,28 @@
+/* =========COMMUN========= */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   /* outline: 2px solid grey; */
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   color: #1c2a1e;
   background-color: #f4f8f1;
   font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+h1,
+h2,
+h3 {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  color: #2f5233;
 }
 .header {
   display: flex;
@@ -16,10 +31,24 @@ body {
   padding-right: 40px;
   background-color: #dcebd5;
 }
+.footer {
+  display: flex;
+  background-color: #dcebd5;
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 0 auto;
+}
 .logo-bett {
   display: flex;
   align-items: center;
   gap: 8px;
+  text-decoration: none;
+  color: #2f5233;
 }
 .logo {
   width: 100px;
@@ -28,7 +57,8 @@ body {
   font-family:
     "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
     Arial, sans-serif;
-  font-size: 24px;
+  font-size: 32px;
+  font-weight: 700;
 }
 .navbar {
   display: flex;
@@ -39,6 +69,20 @@ body {
   color: #ffffff;
   padding: 10px 20px;
   border-radius: 10px;
+  border-left: 4px solid black;
+  border-bottom: 2px solid black;
+  text-decoration: none;
+}
+.date {
+  font-weight: 800;
+}
+.prix {
+  font-weight: 800;
+  color: #2f5233;
+}
+.up {
+  text-align: end;
+  padding: 10px 20px;
 }
 /* accueil */
 .event {
@@ -52,12 +96,16 @@ body {
   background-color: #2f5233;
   color: #ffffff;
 }
+.event-titre {
+  color: #ffffff;
+}
 .main-content {
   display: flex;
 }
 .aside {
   width: 200px;
   padding: 20px 40px;
+  border-right: 2px solid #2f5233;
 }
 .interlien {
   display: flex;
@@ -78,7 +126,7 @@ body {
   padding: 20px 0px;
 }
 .desc-accueil {
-  width: 800px;
+  width: 75%;
 }
 #accessibilite {
   display: flex;
@@ -89,8 +137,12 @@ body {
 .titre-index {
   text-align: center;
 }
-/* entrain de me battre pour faire l'affichage comme je veux */
-.desc-accessibilite {
+#contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
 }
 
 /* ============= CONTACT=========*/
