@@ -19,14 +19,14 @@ C'est le moment de montrer **tout ce que vous savez faire**, et surtout ... que 
 
 C'est la checklist de votre projet : chaque point **doit** être présent.
 
-- [ ] **3 pages** minimum, avec une **navigation commune** (le même menu sur chaque page)
-- [ ] une **arborescence propre** : un dossier `css/`, un dossier `img/`, des fichiers bien nommés
-- [ ] du **HTML sémantique** (`header`, `nav`, `main`, `footer`, ...), et un `alt` sur chaque image
+- [x] **3 pages** minimum, avec une **navigation commune** (le même menu sur chaque page)
+- [x] une **arborescence propre** : un dossier `css/`, un dossier `img/`, des fichiers bien nommés
+- [x] du **HTML sémantique** (`header`, `nav`, `main`, `footer`, ...), et un `alt` sur chaque image
 - [ ] du CSS **externe** uniquement, avec des **classes** bien nommées, et **sans répétition** d'un fichier à l'autre
-- [ ] **Flexbox** pour l'en-tête et le pied de page, **et** sur au moins **2** autres zones **différentes** du site
-- [ ] au moins **1 composant** réutilisé (un bouton, une carte, ...), avec sa base et ses variantes si besoin
+- [x] **Flexbox** pour l'en-tête et le pied de page, **et** sur au moins **2** autres zones **différentes** du site
+- [x] au moins **1 composant** réutilisé (un bouton, une carte, ...), avec sa base et ses variantes si besoin
 - [ ] un site **responsive** : une version ordinateur et une version mobile (au moins **1** point de rupture)
-- [ ] des couleurs **accessibles** : un contraste de niveau **AAA** pour **tous** les textes
+- [x] des couleurs **accessibles** : un contraste de niveau **AAA** pour **tous** les textes
 
 ```
 projet-solo-prenom/
